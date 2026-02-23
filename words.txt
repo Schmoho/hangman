@@ -1,15 +1,42 @@
-computer
-terminal
-monitor
-keyboard
-python
-algorithm
-network
-database
-function
-variable
-compiler
-streamlit
-software
-hangman
-retro
+Alles Liebe zum Geburtstag Mama
+Galgenmaennchen
+Tastatur
+Bildschirm
+Programmierung
+Datenbank
+Algorithmus
+Netzwerk
+Kommandozeile
+Betriebssystem
+Dateiverwaltung
+Konsolenfenster
+Fehlermeldung
+Speicherverwaltung
+Versionskontrolle
+Quellcode
+Paketmanager
+Fehlerbehebung
+Testabdeckung
+Entwicklungsumgebung
+Sitzungsverlauf
+Nutzeroberflaeche
+Seitennavigation
+Retrodesign
+Monochrom
+Zeichenkette
+Schleifenlogik
+Bedingte Anweisung
+Zufallsauswahl
+Buchstabenraten
+Wortliste
+Bildschirmtext
+Eingabepruefung
+Ausgabeformat
+Wiederholungsschleife
+Klartextprotokoll
+Debug Modus
+Stabile Version
+Schnelle Iteration
+Saubere Architektur
+Modulare Struktur
+Automatischer Neustart
