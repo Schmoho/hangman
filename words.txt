@@ -1,0 +1,15 @@
+computer
+terminal
+monitor
+keyboard
+python
+algorithm
+network
+database
+function
+variable
+compiler
+streamlit
+software
+hangman
+retro
